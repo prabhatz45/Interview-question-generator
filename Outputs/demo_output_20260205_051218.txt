@@ -1,0 +1,172 @@
+===== AI Interview System Demo Output =====
+
+----- JD ANALYSIS -----
+{
+  "role_title": "Python Developer",
+  "experience_level": "3+ years",
+  "must_have_skills": [
+    "Python",
+    "Flask",
+    "FastAPI",
+    "SQL",
+    "Git",
+    "REST APIs"
+  ],
+  "good_to_have_skills": [
+    "Azure",
+    "Docker",
+    "CI/CD pipelines"
+  ],
+  "responsibilities": [
+    "Building backend services",
+    "Integrating APIs",
+    "Writing clean code",
+    "Collaborating with frontend developers"
+  ],
+  "interview_focus_areas": [
+    "Python programming",
+    "Flask/FastAPI frameworks",
+    "SQL databases",
+    "Git version control",
+    "REST API design and integration"
+  ]
+}
+
+----- GENERATED QUESTIONS -----
+1. [Technical | Easy] What are Python decorators and how are they used?
+   Expected Skills: Python
+
+2. [Technical | Easy] Explain the difference between a list and a tuple in Python.
+   Expected Skills: Python
+
+3. [Technical | Medium] How do you design RESTful APIs using Flask or FastAPI? Provide key considerations.
+   Expected Skills: Python, Flask, FastAPI, REST APIs
+
+4. [Technical | Medium] Describe how you would optimize SQL queries for better performance.
+   Expected Skills: SQL
+
+5. [Technical | Hard] Explain how you would implement authentication and authorization in a Flask or FastAPI backend service.
+   Expected Skills: Python, Flask, FastAPI, REST APIs
+
+6. [Technical | Hard] How would you set up a CI/CD pipeline for a Python backend application using Docker and Azure?
+   Expected Skills: Python, Docker, CI/CD pipelines, Azure
+
+7. [Scenario | Medium] You need to integrate a third-party REST API into your backend service. How would you approach error handling and retries?
+   Expected Skills: Python, REST APIs, Flask, FastAPI
+
+8. [Scenario | Hard] Your backend service is experiencing performance bottlenecks under high load. How would you identify and resolve these issues?
+   Expected Skills: Python, Flask, FastAPI, SQL, Docker
+
+9. [Behavioral | Easy] Describe a time when you collaborated with frontend developers to deliver a project. What was your role?
+   Expected Skills: Collaboration, Communication
+
+10. [Behavioral | Medium] Tell me about a challenging bug you encountered in your Python backend code and how you resolved it.
+   Expected Skills: Python, Problem Solving
+
+----- ANSWERS + EVALUATIONS -----
+
+Evaluation 1:
+{
+  "question": "What are Python decorators and how are they used?",
+  "candidate_answer": "List is mutable and tuple is immutable. List can be changed, tuple cannot.",
+  "expected_skills": [
+    "Python"
+  ],
+  "score_out_of_10": 1,
+  "verdict": "Weak",
+  "strengths": [
+    "The candidate shows some knowledge of Python data types."
+  ],
+  "weaknesses": [
+    "The answer does not address the question about decorators.",
+    "Confuses the topic by discussing lists and tuples instead of decorators.",
+    "Lacks explanation or examples related to decorators."
+  ],
+  "improvements": [
+    "Focus on the specific topic asked: Python decorators.",
+    "Explain what decorators are, their purpose, and how they are applied.",
+    "Provide a simple example of a decorator usage in Python."
+  ],
+  "follow_up_question": "Can you explain what a Python decorator is and provide a simple example of how it is used?"
+}
+
+Evaluation 2:
+{
+  "question": "Explain the difference between a list and a tuple in Python.",
+  "candidate_answer": "REST API uses HTTP methods like GET and POST. Flask uses @app.route and returns JSON.",
+  "expected_skills": [
+    "Python"
+  ],
+  "score_out_of_10": 1,
+  "verdict": "Weak",
+  "strengths": [
+    "Mentions some technical concepts related to programming"
+  ],
+  "weaknesses": [
+    "Does not address the question about lists and tuples in Python",
+    "Confuses the topic with REST API and Flask which are unrelated",
+    "No explanation of list or tuple characteristics"
+  ],
+  "improvements": [
+    "Focus on the specific question asked about Python data structures",
+    "Explain that lists are mutable and tuples are immutable",
+    "Provide examples or use cases for lists and tuples"
+  ],
+  "follow_up_question": "Can you explain the difference between mutable and immutable data types in Python?"
+}
+
+Evaluation 3:
+{
+  "question": "How do you design RESTful APIs using Flask or FastAPI? Provide key considerations.",
+  "candidate_answer": "To add auth in FastAPI, use OAuth2PasswordBearer and JWT tokens with dependencies.",
+  "expected_skills": [
+    "Python",
+    "Flask",
+    "FastAPI",
+    "REST APIs"
+  ],
+  "score_out_of_10": 3,
+  "verdict": "Weak",
+  "strengths": [
+    "Mentions FastAPI-specific authentication methods",
+    "Shows awareness of security considerations in API design"
+  ],
+  "weaknesses": [
+    "Does not address overall RESTful API design principles",
+    "No mention of Flask despite being asked",
+    "Lacks discussion on routing, request handling, response formatting, or error handling",
+    "Does not cover key considerations like versioning, documentation, or validation"
+  ],
+  "improvements": [
+    "Provide a broader overview of RESTful API design using Flask and FastAPI",
+    "Include key considerations such as routing, request/response handling, validation, error handling, and documentation",
+    "Mention Flask usage explicitly as requested",
+    "Explain authentication as one part of API design rather than the sole focus"
+  ],
+  "follow_up_question": "Can you outline the main steps and best practices for designing a RESTful API using Flask or FastAPI, including how you handle routing, validation, and error handling?"
+}
+
+----- FINAL RECOMMENDATION -----
+{
+  "final_decision": "Reject",
+  "overall_score_out_of_10": 2.0,
+  "summary": "The candidate demonstrates limited understanding of fundamental Python concepts and fails to address key questions accurately. Their knowledge of Python decorators, data structures, and RESTful API design using Flask and FastAPI is weak and incomplete. While there is some awareness of FastAPI authentication mechanisms, the candidate lacks comprehensive knowledge of REST API design principles and relevant Python skills required for the role. Overall, the candidate does not meet the must-have skill requirements for the Python Developer position with 3+ years of experience.",
+  "strengths": [
+    "Shows some awareness of Python data types.",
+    "Mentions FastAPI-specific authentication methods.",
+    "Understands security considerations in API design."
+  ],
+  "concerns": [
+    "Fails to answer questions on Python decorators and data structures correctly.",
+    "Confuses unrelated topics in answers, indicating poor focus and understanding.",
+    "Lacks knowledge of Flask despite it being a required skill.",
+    "Does not demonstrate understanding of RESTful API design principles.",
+    "Answers are incomplete and lack depth required for the role."
+  ],
+  "role_fit_analysis": "The candidate does not demonstrate the necessary proficiency in Python, Flask, FastAPI, and REST API design expected from a developer with over 3 years of experience. Their inability to correctly explain fundamental concepts and design principles suggests they are not ready to fulfill the responsibilities of the role effectively.",
+  "recommended_next_steps": [
+    "Reject the candidate for this position.",
+    "Consider providing feedback highlighting areas for improvement if appropriate.",
+    "Encourage the candidate to strengthen their core Python and API design skills before reapplying."
+  ]
+}
